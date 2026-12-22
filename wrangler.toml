@@ -1,0 +1,37 @@
+name = "master-yousef-wolfmm"
+account_id = "90b167a62cd32cbadc577515649e328d"
+main = "panel-silence-worker.js"
+compatibility_date = "2024-11-06"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "KV"
+id = "bbbef8af0eb6432ab510b7d9e38afb62"
+
+[[durable_objects.bindings]]
+name = "LiveCounter"
+class_name = "LiveCounter"
+
+[exports.LiveCounter]
+type = "durable-object"
+storage = "sqlite"
+
+[vars]
+BRAND_FULL = "MASTER YOUSEF WOLFm"
+BRAND_NAME = "MASTER YOUSEF"
+GEMINI_MODEL = "gemini-1.5-flash"
+PUBLIC_URL = "https://master-yousef-wolf.g7781222.workers.dev"
+SUPPORT_URL = "https://t.me/Kmnbvczx0090"
+TELEGRAM_CHANNEL = "https://t.me/vpnstan1"
+TG_ADMIN_ID = "7300596847"
+
+# Required runtime secrets: configure with Wrangler secret put.
+# Never place real values in this file or commit them:
+# TG_BOT_TOKEN
+# UUID
+# GEMINI_API_KEY
+
+# Persist Worker logs in Cloudflare Observability
+[observability]
+enabled = true
